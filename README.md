@@ -21,6 +21,8 @@
 
 # StationMeteoSTM32
 
+<p align="center"><img src="img/WWW.jpg" alt="Composants de la station météo" width="400"></p>
+
 Station météo embarquée sur carte **NUCLEO-L476RG** (STM32L476RG), projet de l'école CESI.
 Elle mesure la température, la pression, l'hygrométrie, la luminosité et la position GPS, puis enregistre les mesures
 au format CSV sur une carte SD.
